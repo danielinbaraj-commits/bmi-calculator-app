@@ -18,6 +18,6 @@ if weight and height:
     elif 18.5 <= bmi < 24.9:
         st.success("You have a normal weight.")
     elif 25 <= bmi < 29.9:
-        st.info("You are overweight.")
+        st.info("You are overweight. Plan regular exercise")
     else:
-        st.error("You are obese.")
+        st.error("You are obese.Discuss with your Doctor")
